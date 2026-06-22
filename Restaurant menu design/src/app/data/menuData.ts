@@ -1,0 +1,120 @@
+import { MenuItemData } from "../components/MenuItem";
+
+export const menuItems: MenuItemData[] = [
+  // Appetizers
+  {
+    id: "app1",
+    name: "Bruschetta al Pomodoro",
+    description: "Toasted bread topped with fresh tomatoes, basil, garlic, and extra virgin olive oil",
+    price: "$12",
+    image: "https://images.unsplash.com/photo-1506280754576-f6fa8a873550?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxicnVzY2hldHRhJTIwYXBwZXRpemVyfGVufDF8fHx8MTc4MTk2NTQwMnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    category: "appetizers",
+    isVegetarian: true,
+  },
+  {
+    id: "app2",
+    name: "Antipasto Platter",
+    description: "Selection of Italian cured meats, artisan cheeses, olives, and marinated vegetables",
+    price: "$18",
+    image: "https://images.unsplash.com/photo-1616789663695-b80a1a9b429e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxnb3VybWV0JTIwYXBwZXRpemVyJTIwcGxhdHRlcnxlbnwxfHx8fDE3ODE5NjUzOTl8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    category: "appetizers",
+  },
+  {
+    id: "app3",
+    name: "Caesar Salad",
+    description: "Crisp romaine lettuce, parmesan cheese, croutons, and creamy Caesar dressing",
+    price: "$14",
+    image: "https://images.unsplash.com/photo-1746211108786-ca20c8f80ecd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjYWVzYXIlMjBzYWxhZCUyMGZyZXNofGVufDF8fHx8MTc4MTk2NTQwMnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    category: "appetizers",
+    isVegetarian: true,
+  },
+  // Main Courses
+  {
+    id: "main1",
+    name: "Grilled Atlantic Salmon",
+    description: "Fresh salmon fillet with lemon butter sauce, seasonal vegetables, and roasted potatoes",
+    price: "$32",
+    image: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxncmlsbGVkJTIwc2FsbW9uJTIwZGlzaHxlbnwxfHx8fDE3ODE5NjU0MDB8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    category: "mains",
+    isSpecial: true,
+  },
+  {
+    id: "main2",
+    name: "Ribeye Steak",
+    description: "12oz prime ribeye steak, grilled to perfection, served with truffle mashed potatoes",
+    price: "$45",
+    image: "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxyaWJleWUlMjBzdGVhayUyMGRpbm5lcnxlbnwxfHx8fDE3ODE5NjU0MDB8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    category: "mains",
+    isSpecial: true,
+  },
+  {
+    id: "main3",
+    name: "Pasta Carbonara",
+    description: "Classic Roman pasta with eggs, pecorino cheese, guanciale, and black pepper",
+    price: "$24",
+    image: "https://images.unsplash.com/photo-1764586119076-61711e8ed25a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwYXN0YSUyMGNhcmJvbmFyYSUyMHJlc3RhdXJhbnR8ZW58MXx8fHwxNzgxOTY1NDAwfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    category: "mains",
+  },
+  // Desserts
+  {
+    id: "dessert1",
+    name: "Chocolate Lava Cake",
+    description: "Warm chocolate cake with a molten center, served with vanilla gelato",
+    price: "$12",
+    image: "https://images.unsplash.com/photo-1663100143193-bca3e76f81b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjaG9jb2xhdGUlMjBkZXNzZXJ0JTIwZ291cm1ldHxlbnwxfHx8fDE3ODE5NjU0MDF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    category: "desserts",
+    isSpecial: true,
+  },
+  {
+    id: "dessert2",
+    name: "Tiramisu",
+    description: "Classic Italian dessert with espresso-soaked ladyfingers and mascarpone cream",
+    price: "$10",
+    image: "https://images.unsplash.com/photo-1698688334089-c68105801d02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0aXJhbWlzdSUyMGRlc3NlcnR8ZW58MXx8fHwxNzgxOTY1NDAxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    category: "desserts",
+  },
+  {
+    id: "dessert3",
+    name: "New York Cheesecake",
+    description: "Creamy cheesecake with graham cracker crust and berry compote",
+    price: "$11",
+    image: "https://images.unsplash.com/photo-1524351199678-941a58a3df50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjaGVlc2VjYWtlJTIwc2xpY2UlMjBkZXNzZXJ0fGVufDF8fHx8MTc4MTk2NTQwM3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    category: "desserts",
+    isVegetarian: true,
+  },
+  // Beverages
+  {
+    id: "bev1",
+    name: "Craft Cocktail",
+    description: "Signature cocktail crafted by our mixologist with premium spirits",
+    price: "$14",
+    image: "https://images.unsplash.com/photo-1695605302696-b82d19ce57cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjcmFmdCUyMGNvY2t0YWlsJTIwZHJpbmt8ZW58MXx8fHwxNzgxOTY1NDAxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    category: "beverages",
+  },
+  {
+    id: "bev2",
+    name: "Fresh Lemonade",
+    description: "House-made lemonade with fresh mint and a hint of lavender",
+    price: "$6",
+    image: "https://images.unsplash.com/photo-1523677011781-c91d1bbe2f9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGxlbW9uYWRlJTIwYmV2ZXJhZ2V8ZW58MXx8fHwxNzgxOTY1NDAzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    category: "beverages",
+    isVegetarian: true,
+  },
+  {
+    id: "bev3",
+    name: "Espresso",
+    description: "Rich Italian espresso made from premium arabica beans",
+    price: "$4",
+    image: "https://images.unsplash.com/photo-1579992357154-faf4bde95b3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlc3ByZXNzbyUyMGNvZmZlZSUyMGN1cHxlbnwxfHx8fDE3ODE5NjU0MDN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    category: "beverages",
+    isVegetarian: true,
+  },
+];
+
+export const categories = [
+  { id: "all", label: "All Items", icon: "🍽️" },
+  { id: "appetizers", label: "Appetizers", icon: "🥗" },
+  { id: "mains", label: "Main Courses", icon: "🍝" },
+  { id: "desserts", label: "Desserts", icon: "🍰" },
+  { id: "beverages", label: "Beverages", icon: "🍹" },
+];
